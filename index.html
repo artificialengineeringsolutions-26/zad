@@ -523,7 +523,7 @@ const WS=[['bism',"Bismillah","التسمية"],['wash',"Hands ×3","غسل ال
 const L=[
 {t:["Why are we here?","لماذا نحن هنا؟"],out:[["Purification is the key to prayer","الطهارة مفتاح الصلاة"],["The hadith on intention","حديث النية"],["Intention is a condition of wudu","النية شرط من شروط الوضوء"]],
 html:()=>`${P("Purification is the key to prayer, and learning it is among the most important duties of every Muslim. The scholars liked to open their books with one hadith: the hadith on intention.","الطهارة مفتاح الصلاة، وتعلّمها من أهم ما يجب على كل مسلم. وكان العلماء يحبّون أن يفتتحوا كتبهم بحديث واحد: حديث النية.")}
-<div class="quote"><small class="big" style="font-size:17px;color:#6b5b2e">عن أمير المؤمنين عمر بن الخطاب رضي الله عنه قال: سمعت رسول الله ﷺ يقول:</small><span class="big">إنَّما الأعمالُ بالنِّيَّاتِ، وإنَّما لكلِّ امرئٍ ما نَوى، فمَن كانت هجرتُه إلى اللهِ ورسولِه فهجرتُه إلى اللهِ ورسولِه، ومَن كانت هجرتُه لدنيا يُصيبُها أو امرأةٍ يَنكِحُها فهجرتُه إلى ما هاجرَ إليه</span><small class="big" style="font-size:17px;color:#6b5b2e">رواه البخاري ومسلم</small><small class="e">Meaning: Actions are only by intentions, and each person will have only what he intended. Whoever emigrated for Allah and His Messenger, his emigration is for Allah and His Messenger; and whoever emigrated for worldly gain or to marry a woman, his emigration is for what he emigrated for. (al-Bukhari and Muslim)</small></div>
+<div class="quote"><small class="big" style="font-size:17px;color:#6b5b2e">عن أمير المؤمنين عمر بن الخطاب رضي الله عنه قال: سمعت رسول الله ﷺ يقول:</small><span class="big">إنَّما الأعمالُ بالنِّيَّاتِ، وإنَّما لكلِّ امرئٍ ما نَوى، فمَن كانت هجرتُه إلى اللهِ ورسولِه فهجرتُه إلى اللهِ ورسولِه، ومَن كانت هجرتُه لدنيا يُصيبُها أو امرأةٍ يَنكِحُها فهجرتُه إلى ما هاجرَ إليه</span><small class="big" style="font-size:17px;color:#6b5b2e">رواه البخاري (١) ومسلم (١٩٠٧)</small><small class="e">Meaning: Actions are only by intentions, and each person will have only what he intended. Whoever emigrated for Allah and His Messenger, his emigration is for Allah and His Messenger; and whoever emigrated for worldly gain or to marry a woman, his emigration is for what he emigrated for. (al-Bukhari, no. 1, and Muslim, no. 1907)</small></div>
 ${figs([['heart','Intention lives in the heart','النية محلها القلب'],['road','Each person has what he intended','لكل امرئ ما نوى']])}
 ${note("No action is counted in the eyes of Allah without intention. Even wudu is not wudu without it. Intention is one of the conditions of wudu, and its place is the heart.","لا يُعتدّ بعمل عند الله بلا نية، حتى الوضوء لا يكون وضوءاً إلا بها. والنية من شروط الوضوء، ومحلها القلب.")}`,
 q:[["Where is the place of intention?","أين محل النية؟"],[["In the heart","في القلب"],["On the tongue, said aloud","على اللسان جهراً"],["In the first washing of the hands","عند غسل اليدين أولاً"]],0,["Intention is in the heart. You will meet it again among the conditions of wudu.","النية محلها القلب، وستمرّ بك مرة أخرى في شروط الوضوء."]]},
@@ -564,9 +564,9 @@ q:[["How far are the arms washed?","إلى أين تُغسل اليدان؟"],[[
 html:()=>`${P("Five things break wudu:","ينقض الوضوءَ خمسةُ أشياء:")}<div class="ics">${[['n1',"Anything that exits from the two passages","الخارج من السبيلين"],['n2',"A large amount of impure matter from the body, like blood","خروج النجس الكثير من البدن كالدم"],['n3',"Loss of consciousness, such as deep sleep","زوال العقل كالنوم المستغرق"],['n4',"Touching the private parts with the hand, without a barrier","مسّ الفرج باليد بلا حائل"],['n5',"Eating camel meat","أكل لحم الإبل"]].map(([k,e,a],i)=>`<div><img src="${I[k]}" alt="">${i+1}. ${B(e,a)}</div>`).join('')}</div>`,
 q:[["Which of these breaks wudu?","أيّ هذه ينقض الوضوء؟"],[["Eating camel meat","أكل لحم الإبل"],["Eating bread","أكل الخبز"],["Drinking water","شرب الماء"]],0,["Eating camel meat is the fifth of the five nullifiers.","أكل لحم الإبل هو الناقض الخامس."]]},
 {t:["Wiping over khuffs or socks","المسح على الخفين أو الجوربين"],out:[["Three conditions","ثلاثة شروط"],["The method","صفة المسح"],["How long it lasts","مدة المسح"]],
-html:()=>`<div class="grid">${box(["Conditions","شروط المسح"],ul([["Put on after a full wudu","لُبسهما على طهارة كاملة"],["They cover the feet with the ankles","أن يسترا القدمين مع الكعبين"],["Pure and lawful: not stolen, not transparent","أن يكونا طاهرين مباحين، غير مسروقين ولا شفافين"]]),'sockwipe')}${box(["Method","صفة المسح"],P("Wipe the top once with wet hands.","يمسح أعلاهما مرة واحدة بيدين مبلولتين."),'wash',1)}${box(["Expiry","مدة المسح"],P("<b>1 day</b> for residents · <b>3 days</b> for travellers","<b>يوم وليلة</b> للمقيم · <b>ثلاثة أيام بلياليهنّ</b> للمسافر"),'days',1)}</div>
+html:()=>`<div class="grid">${box(["Conditions","شروط المسح"],ul([["Put on after a full wudu","لُبسهما على طهارة كاملة"],["They cover the feet with the ankles","أن يسترا القدمين مع الكعبين"],["Pure and lawful: not stolen, not transparent","أن يكونا طاهرين مباحين، غير مسروقين ولا شفافين"]]),'sockwipe')}${box(["Method","صفة المسح"],P("Wipe the top once with wet hands.","يمسح أعلاهما مرة واحدة بيدين مبلولتين."),'wash',1)}${box(["Expiry","مدة المسح"],P("<b>1 day and night</b> for residents · <b>3 days and nights</b> for travellers","<b>يوم وليلة</b> للمقيم · <b>ثلاثة أيام بلياليهنّ</b> للمسافر"),'days',1)}</div>
 ${note("Wiping is a concession. It is better than removing the khuffs to wash, following the Sunnah and differing from the innovators.","المسح رخصة، وهو أفضل من نزع الخفين للغسل، اتباعاً للسنة ومخالفةً لأهل البدع.")}`,
-q:[["How long may a traveller wipe over socks?","كم مدة المسح للمسافر؟"],[["3 days","ثلاثة أيام بلياليهنّ"],["1 day","يوم وليلة"],["Until the socks are removed, however long","حتى يخلعهما مهما طال"]],0,["Residents wipe for 1 day and travellers for 3 days.","يمسح المقيم يوماً وليلة، والمسافر ثلاثة أيام بلياليهنّ."]]},
+q:[["How long may a traveller wipe over socks?","كم مدة المسح للمسافر؟"],[["3 days and nights","ثلاثة أيام بلياليهنّ"],["1 day and night","يوم وليلة"],["Until the socks are removed, however long","حتى يخلعهما مهما طال"]],0,["Residents wipe for 1 day and night, and travellers for 3 days and nights.","يمسح المقيم يوماً وليلة، والمسافر ثلاثة أيام بلياليهنّ."]]},
 {t:["Tayammum","أحكام التيمم"],out:[["When it is allowed","متى يُشرع"],["The method","صفته"],["What invalidates it","مبطلاته"]],
 html:()=>`<div class="grid">${box(["When is it allowed?","متى يُشرع التيمم؟"],ul([["When there is no water","عند عدم الماء"],["When water would harm the body","إذا كان الماء يضرّ البدن"]]),'drytap')}${box(["Method","صفته"],P("Strike the earth with both hands, wipe the face, then the hands.","يضرب الأرض بيديه، ثم يمسح وجهه ثم كفيه."),'strike',1)}${box(["Invalidated by","مبطلاته"],P("Finding water, or being able to use it, or anything that breaks wudu.","وجود الماء أو القدرة على استعماله، وكل ما ينقض الوضوء."),'oktap')}</div>
 ${figs([['strike','1. Strike the earth','١. يضرب الأرض'],['facehands','2. Wipe the face, then the hands','٢. يمسح وجهه ثم كفيه']])}
@@ -654,7 +654,7 @@ lesEl.addEventListener('click',e=>{
 });
 tocEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&!b.disabled)show(+b.dataset.i)});
 $('snd').addEventListener('click',()=>{snd=!snd;try{localStorage.setItem('ilmify-sound',snd?'on':'off')}catch(e){}toc();if(snd)tone([[660,0]])});
-$('reset').addEventListener('click',()=>{S={done:[],cur:0,stars:{}};save();show(0)});
+$('reset').addEventListener('click',()=>{S={done:[],cur:0,stars:{},best:{}};save();show(0);updPts()});
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g){const i=+g.dataset.go;if(open(i)){S.cur=i;save()}}});
 
 /* ---------- games and points ---------- */
@@ -695,7 +695,7 @@ function renderGames(){
  glist.hidden=false;$('ghead').hidden=false;gEl.hidden=true;$('v-games').classList.remove('playing');updPts();
 }
 let GS=null;
-function stopGame(){if(GS){GS.stop=true;if(GS.raf)cancelAnimationFrame(GS.raf);if(GS.timer)clearInterval(GS.timer);if(GS.spawn)clearInterval(GS.spawn)}}
+function stopGame(){if(GS){GS.stop=true;if(GS.raf)cancelAnimationFrame(GS.raf);if(GS.timer)clearInterval(GS.timer);if(GS.spawn)clearInterval(GS.spawn);if(GS.key)removeEventListener('keydown',GS.key)}}
 const DROPG='<svg viewBox="0 0 30 36" aria-hidden="true"><path d="M15 2Q28 18 28 24A13 13 0 0 1 2 24Q2 18 15 2Z" fill="#7CC4E8" stroke="#1F6F8F" stroke-width="2"/><circle cx="11" cy="23" r="1.8" fill="#1F4A3C"/><circle cx="19" cy="23" r="1.8" fill="#1F4A3C"/><path d="M11 28q4 3 8 0" fill="none" stroke="#1F4A3C" stroke-width="1.8" stroke-linecap="round"/></svg>';
 const DROPB='<svg viewBox="0 0 34 30" aria-hidden="true"><path d="M6 14q-2-9 8-9q4-4 10 0q9 1 6 9q4 7-4 10q-6 5-12 1q-10 1-8-11Z" fill="#9C7A4E" stroke="#5E4426" stroke-width="2"/></svg>';
 function catchGame(g){
@@ -709,7 +709,7 @@ function catchGame(g){
 function catchStart(){
  const G=GS,ar=$('arena');$('cstart').remove();G.running=true;
  G.spawn=setInterval(()=>{if(G.stop)return;const good=Math.random()<0.72,el=document.createElement('div');el.className='fall';el.innerHTML=good?DROPG:DROPB;const x=6+Math.random()*88;el.style.left=x+'%';ar.appendChild(el);G.items.push({el,x,y:-40,v:90+Math.random()*70+(30-G.left)*3,good})},650);
- G.timer=setInterval(()=>{G.left--;$('gst').innerHTML=B(`Time: ${G.left} · Points: ${G.score}`,`الوقت: ${G.left} · النقاط: ${G.score}`);if(G.left<=0){stopGame();removeEventListener('keydown',G.key);finish(Math.min(100,G.score))}},1000);
+ G.timer=setInterval(()=>{G.left--;$('gst').innerHTML=B(`Time: ${G.left} · Points: ${G.score}`,`الوقت: ${G.left} · النقاط: ${G.score}`);if(G.left<=0){stopGame();finish(Math.min(100,G.score))}},1000);
  const H0=()=>ar.clientHeight;
  const step=t=>{if(G.stop)return;const dt=G.last?Math.min(0.05,(t-G.last)/1000):0;G.last=t;const hgt=H0();
   G.items=G.items.filter(it=>{it.y+=it.v*dt;it.el.style.transform=`translateY(${it.y}px)`;
@@ -765,12 +765,12 @@ $('v-games').addEventListener('click',e=>{
  if(e.target.closest('#cdone')&&GS&&GS.g.type==='colour')return finish(Math.round(Object.keys(GS.done).length/CREG.length*100));
  const lt=e.target.closest('.lt');if(lt&&GS&&GS.g.type==='words'&&!lt.disabled){const G=GS;
   if(lt.dataset.ch===G.L[G.pos]){lt.disabled=true;lt.classList.add('used');G.pos++;const wb=$('wbox');wb.querySelector('.built').textContent=G.L.slice(0,G.pos).join('');wb.querySelectorAll('i').forEach((x,i)=>x.hidden=i<G.pos);tone([[480+G.pos*60,0]]);
-   if(G.pos===G.L.length){const add=Math.max(5,20-5*G.mis);G.score+=add;wb.classList.add('ok');$('gfb').className='fb good';$('gfb').innerHTML=B(`Well done! +${add}`,`أحسنت! +${add}`);mood('joy');yay();confetti(wb);setTimeout(()=>{G.n++;wordRound()},1400)}}
+   if(G.pos===G.L.length){const add=Math.max(5,20-5*G.mis);G.score+=add;wb.classList.add('ok');$('gfb').className='fb good';$('gfb').innerHTML=B(`Well done! +${add}`,`أحسنت! +${add}`);mood('joy');yay();confetti(wb);setTimeout(()=>{if(G.stop||GS!==G)return;G.n++;wordRound()},1400)}}
   else{G.mis++;lt.classList.remove('no');void lt.offsetWidth;lt.classList.add('no');mood('think');oops()}return}
  const tb=e.target.closest('.tfb');if(tb&&GS&&GS.g.type==='tf'&&!GS.lock){const G=GS,it=G.list[G.n],fb=$('gfb');G.lock=true;
   if(+tb.dataset.tf===it[2]){G.streak++;const add=10+(G.streak>=3?5:0);G.score+=add;tb.classList.add('right');fb.className='fb good';fb.innerHTML=B(`Correct! +${add}`,`صحيح! +${add}`);mood('joy');tone([[660,0],[880,.08]])}
   else{G.streak=0;tb.classList.add('wrong');fb.className='fb';fb.innerHTML=B(it[2]?'It is true.':'It is false.',it[2]?'العبارة صحيحة.':'العبارة خاطئة.');mood('think');oops()}
-  setTimeout(()=>{if(G.stop)return;G.n++;tfRound()},900);return}
+  setTimeout(()=>{if(G.stop||GS!==G)return;G.n++;tfRound()},900);return}
 
  const pl=e.target.closest('[data-play]');if(pl)return play(pl.dataset.play);
  if(e.target.closest('[data-back]'))return renderGames();
@@ -778,19 +778,19 @@ $('v-games').addEventListener('click',e=>{
  if(ch&&GS&&!GS.lock){const G=GS,it=G.list[G.n],k=+ch.dataset.ch,fb=$('gfb');G.lock=true;
   if(k===it[2]){G.streak++;const add=10+(G.streak>=3?5:0);G.score+=add;ch.classList.add('right');fb.className='fb good';fb.innerHTML=B(`Correct! +${add}`,`صحيح! +${add}`)+(G.streak>=3?` <b class="streak">${B(`${G.streak} in a row!`,`${G.streak} على التوالي!`)}</b>`:'');mood('joy');yay();confetti(ch)}
   else{G.streak=0;ch.classList.add('wrong');gEl.querySelector(`[data-ch="${it[2]}"]`).classList.add('right');fb.className='fb';fb.innerHTML=B(`Not this time. The answer is “${g2(G.g.ch[it[2]])[0]}”.`,`ليس هذه المرة. الجواب: «${G.g.ch[it[2]][1]}».`);mood('think');oops()}
-  setTimeout(()=>{G.n++;pickRound()},1500);return}
+  setTimeout(()=>{if(G.stop||GS!==G)return;G.n++;pickRound()},1500);return}
  const mc=e.target.closest('.mc');
  if(mc&&GS&&GS.g.type==='memory'&&!GS.lock){const G=GS,k=+mc.dataset.c;if(mc.classList.contains('up'))return;mc.classList.add('up');G.open.push(k);tone([[500,0]]);
   if(G.open.length===2){G.moves++;const[a,b]=G.open,ca=G.cards[a],cb=G.cards[b];$('gst').innerHTML=B(`Moves: ${G.moves}`,`المحاولات: ${G.moves}`);
    if(ca[0]===cb[0]){G.got.push(ca[0]);G.open=[];[a,b].forEach(x=>gEl.querySelector(`[data-c="${x}"]`).classList.add('got'));mood('joy');tone([[660,0],[880,.1]]);
-    if(G.got.length===G.g.pairs.length)setTimeout(()=>finish(Math.max(30,Math.min(100,100-(G.moves-6)*5))),700)}
-   else{G.lock=true;mood('think');setTimeout(()=>{[a,b].forEach(x=>gEl.querySelector(`[data-c="${x}"]`).classList.remove('up'));G.open=[];G.lock=false},900)}}
+    if(G.got.length===G.g.pairs.length)setTimeout(()=>{if(G.stop||GS!==G)return;finish(Math.max(30,Math.min(100,100-(G.moves-6)*5)))},700)}
+   else{G.lock=true;mood('think');setTimeout(()=>{if(G.stop||GS!==G)return;[a,b].forEach(x=>gEl.querySelector(`[data-c="${x}"]`).classList.remove('up'));G.open=[];G.lock=false},900)}}
   return}
  const rb=e.target.closest('.rb');
  if(rb&&GS&&GS.g.type==='race'){const G=GS;if(rb.classList.contains('ok'))return;
   if(!G.t0){G.t0=performance.now();G.timer=setInterval(()=>{const s=$('gst');if(s&&G.t0)s.textContent=((performance.now()-G.t0)/1000+G.pen).toFixed(1)+' s';else clearInterval(G.timer)},100)}
   if(+rb.dataset.r===G.next){rb.classList.add('ok');rb.querySelector('.ogn').textContent=++G.next;tone([[440+G.next*60,0]]);
-   if(G.next===WS.length){clearInterval(G.timer);const sec=(performance.now()-G.t0)/1000+G.pen;G.t0=0;setTimeout(()=>finish(Math.max(20,Math.min(100,Math.round(100-Math.max(0,sec-6)*5)))),500)}}
+   if(G.next===WS.length){clearInterval(G.timer);const sec=(performance.now()-G.t0)/1000+G.pen;G.t0=0;setTimeout(()=>{if(G.stop||GS!==G)return;finish(Math.max(20,Math.min(100,Math.round(100-Math.max(0,sec-6)*5))))},500)}}
   else{G.pen+=2;rb.classList.remove('no');void rb.offsetWidth;rb.classList.add('no');oops()}}
 });
 const g2=c=>c;
